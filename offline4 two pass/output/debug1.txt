@@ -1,0 +1,12 @@
+Visiting Start_1: intmain(){intk;k=0;println(k);if(!k){println(k);}return1;}
+Visiting Func_definition_2: main
+Visiting Statement_1 (var_declaration): intk;
+Inserting variable: k
+Assigned offset for k: [BP-2]
+Visiting Expression_2: k=0
+Visiting Factor_4: 0
+### Visiting Statement_8 (println): println(k);
+Visiting Statement_5 (if): if(!k){println(k);}
+### Visiting Statement_8 (println): println(k);
+Visiting Statement_9 (return): return1;
+Visiting Factor_4: 1

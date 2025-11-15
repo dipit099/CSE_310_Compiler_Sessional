@@ -1,0 +1,339 @@
+start : program 	<Line: 1-38>
+ program : program unit 	<Line: 1-38>
+  program : unit 	<Line: 1-1>
+   unit : var_declaration 	<Line: 1-1>
+    var_declaration : type_specifier declaration_list SEMICOLON 	<Line: 1-1>
+     type_specifier : INT 	<Line: 1-1>
+      INT : int	<Line: 1>
+     declaration_list : declaration_list COMMA ID 	<Line: 1-1>
+      declaration_list : ID 	<Line: 1-1>
+       ID : i	<Line: 1>
+      COMMA : ,	<Line: 1>
+      ID : j	<Line: 1>
+     SEMICOLON : ;	<Line: 1>
+  unit : func_definition 	<Line: 2-38>
+   func_definition : type_specifier ID LPAREN RPAREN compound_statement 	<Line: 2-38>
+    type_specifier : INT 	<Line: 2-2>
+     INT : int	<Line: 2>
+    ID : main	<Line: 2>
+    LPAREN : (	<Line: 2>
+    RPAREN : )	<Line: 2>
+    compound_statement : LCURL statements RCURL 	<Line: 3-38>
+     LCURL : {	<Line: 3>
+     statements : statements statement 	<Line: 5-37>
+      statements : statements statement 	<Line: 5-35>
+       statements : statements statement 	<Line: 5-34>
+        statements : statements statement 	<Line: 5-32>
+         statements : statements statement 	<Line: 5-31>
+          statements : statements statement 	<Line: 5-29>
+           statements : statements statement 	<Line: 5-28>
+            statements : statements statement 	<Line: 5-26>
+             statements : statements statement 	<Line: 5-25>
+              statements : statements statement 	<Line: 5-23>
+               statements : statements statement 	<Line: 5-22>
+                statements : statements statement 	<Line: 5-20>
+                 statements : statements statement 	<Line: 5-19>
+                  statements : statements statement 	<Line: 5-17>
+                   statements : statements statement 	<Line: 5-16>
+                    statements : statements statement 	<Line: 5-14>
+                     statements : statements statement 	<Line: 5-13>
+                      statements : statements statement 	<Line: 5-11>
+                       statements : statements statement 	<Line: 5-10>
+                        statements : statements statement 	<Line: 5-8>
+                         statements : statements statement 	<Line: 5-7>
+                          statements : statement 	<Line: 5-5>
+                           statement : var_declaration 	<Line: 5-5>
+                            var_declaration : type_specifier declaration_list SEMICOLON 	<Line: 5-5>
+                             type_specifier : INT 	<Line: 5-5>
+                              INT : int	<Line: 5>
+                             declaration_list : declaration_list COMMA ID 	<Line: 5-5>
+                              declaration_list : declaration_list COMMA ID 	<Line: 5-5>
+                               declaration_list : declaration_list COMMA ID 	<Line: 5-5>
+                                declaration_list : declaration_list COMMA ID 	<Line: 5-5>
+                                 declaration_list : declaration_list COMMA ID 	<Line: 5-5>
+                                  declaration_list : ID 	<Line: 5-5>
+                                   ID : k	<Line: 5>
+                                  COMMA : ,	<Line: 5>
+                                  ID : ll	<Line: 5>
+                                 COMMA : ,	<Line: 5>
+                                 ID : m	<Line: 5>
+                                COMMA : ,	<Line: 5>
+                                ID : n	<Line: 5>
+                               COMMA : ,	<Line: 5>
+                               ID : o	<Line: 5>
+                              COMMA : ,	<Line: 5>
+                              ID : p	<Line: 5>
+                             SEMICOLON : ;	<Line: 5>
+                          statement : expression_statement 	<Line: 7-7>
+                           expression_statement : expression SEMICOLON 	<Line: 7-7>
+                            expression : variable ASSIGNOP logic_expression 	<Line: 7-7>
+                             variable : ID 	<Line: 7-7>
+                              ID : i	<Line: 7>
+                             ASSIGNOP : =	<Line: 7>
+                             logic_expression : rel_expression 	<Line: 7-7>
+                              rel_expression : simple_expression 	<Line: 7-7>
+                               simple_expression : term 	<Line: 7-7>
+                                term : unary_expression 	<Line: 7-7>
+                                 unary_expression : factor 	<Line: 7-7>
+                                  factor : CONST_INT 	<Line: 7-7>
+                                   CONST_INT : 1	<Line: 7>
+                            SEMICOLON : ;	<Line: 7>
+                         statement : PRINTLN LPAREN ID RPAREN SEMICOLON 	<Line: 8-8>
+                          PRINTLN : println	<Line: 8>
+                          LPAREN : (	<Line: 8>
+                          ID : i	<Line: 8>
+                          RPAREN : )	<Line: 8>
+                          SEMICOLON : ;	<Line: 8>
+                        statement : expression_statement 	<Line: 10-10>
+                         expression_statement : expression SEMICOLON 	<Line: 10-10>
+                          expression : variable ASSIGNOP logic_expression 	<Line: 10-10>
+                           variable : ID 	<Line: 10-10>
+                            ID : j	<Line: 10>
+                           ASSIGNOP : =	<Line: 10>
+                           logic_expression : rel_expression 	<Line: 10-10>
+                            rel_expression : simple_expression 	<Line: 10-10>
+                             simple_expression : simple_expression ADDOP term 	<Line: 10-10>
+                              simple_expression : term 	<Line: 10-10>
+                               term : unary_expression 	<Line: 10-10>
+                                unary_expression : factor 	<Line: 10-10>
+                                 factor : CONST_INT 	<Line: 10-10>
+                                  CONST_INT : 5	<Line: 10>
+                              ADDOP : +	<Line: 10>
+                              term : unary_expression 	<Line: 10-10>
+                               unary_expression : factor 	<Line: 10-10>
+                                factor : CONST_INT 	<Line: 10-10>
+                                 CONST_INT : 8	<Line: 10>
+                          SEMICOLON : ;	<Line: 10>
+                       statement : PRINTLN LPAREN ID RPAREN SEMICOLON 	<Line: 11-11>
+                        PRINTLN : println	<Line: 11>
+                        LPAREN : (	<Line: 11>
+                        ID : j	<Line: 11>
+                        RPAREN : )	<Line: 11>
+                        SEMICOLON : ;	<Line: 11>
+                      statement : expression_statement 	<Line: 13-13>
+                       expression_statement : expression SEMICOLON 	<Line: 13-13>
+                        expression : variable ASSIGNOP logic_expression 	<Line: 13-13>
+                         variable : ID 	<Line: 13-13>
+                          ID : k	<Line: 13>
+                         ASSIGNOP : =	<Line: 13>
+                         logic_expression : rel_expression 	<Line: 13-13>
+                          rel_expression : simple_expression 	<Line: 13-13>
+                           simple_expression : simple_expression ADDOP term 	<Line: 13-13>
+                            simple_expression : term 	<Line: 13-13>
+                             term : unary_expression 	<Line: 13-13>
+                              unary_expression : factor 	<Line: 13-13>
+                               factor : variable 	<Line: 13-13>
+                                variable : ID 	<Line: 13-13>
+                                 ID : i	<Line: 13>
+                            ADDOP : +	<Line: 13>
+                            term : term MULOP unary_expression 	<Line: 13-13>
+                             term : unary_expression 	<Line: 13-13>
+                              unary_expression : factor 	<Line: 13-13>
+                               factor : CONST_INT 	<Line: 13-13>
+                                CONST_INT : 2	<Line: 13>
+                             MULOP : *	<Line: 13>
+                             unary_expression : factor 	<Line: 13-13>
+                              factor : variable 	<Line: 13-13>
+                               variable : ID 	<Line: 13-13>
+                                ID : j	<Line: 13>
+                        SEMICOLON : ;	<Line: 13>
+                     statement : PRINTLN LPAREN ID RPAREN SEMICOLON 	<Line: 14-14>
+                      PRINTLN : println	<Line: 14>
+                      LPAREN : (	<Line: 14>
+                      ID : k	<Line: 14>
+                      RPAREN : )	<Line: 14>
+                      SEMICOLON : ;	<Line: 14>
+                    statement : expression_statement 	<Line: 16-16>
+                     expression_statement : expression SEMICOLON 	<Line: 16-16>
+                      expression : variable ASSIGNOP logic_expression 	<Line: 16-16>
+                       variable : ID 	<Line: 16-16>
+                        ID : m	<Line: 16>
+                       ASSIGNOP : =	<Line: 16>
+                       logic_expression : rel_expression 	<Line: 16-16>
+                        rel_expression : simple_expression 	<Line: 16-16>
+                         simple_expression : term 	<Line: 16-16>
+                          term : term MULOP unary_expression 	<Line: 16-16>
+                           term : unary_expression 	<Line: 16-16>
+                            unary_expression : factor 	<Line: 16-16>
+                             factor : variable 	<Line: 16-16>
+                              variable : ID 	<Line: 16-16>
+                               ID : k	<Line: 16>
+                           MULOP : %	<Line: 16>
+                           unary_expression : factor 	<Line: 16-16>
+                            factor : CONST_INT 	<Line: 16-16>
+                             CONST_INT : 9	<Line: 16>
+                      SEMICOLON : ;	<Line: 16>
+                   statement : PRINTLN LPAREN ID RPAREN SEMICOLON 	<Line: 17-17>
+                    PRINTLN : println	<Line: 17>
+                    LPAREN : (	<Line: 17>
+                    ID : m	<Line: 17>
+                    RPAREN : )	<Line: 17>
+                    SEMICOLON : ;	<Line: 17>
+                  statement : expression_statement 	<Line: 19-19>
+                   expression_statement : expression SEMICOLON 	<Line: 19-19>
+                    expression : variable ASSIGNOP logic_expression 	<Line: 19-19>
+                     variable : ID 	<Line: 19-19>
+                      ID : n	<Line: 19>
+                     ASSIGNOP : =	<Line: 19>
+                     logic_expression : rel_expression 	<Line: 19-19>
+                      rel_expression : simple_expression RELOP simple_expression 	<Line: 19-19>
+                       simple_expression : term 	<Line: 19-19>
+                        term : unary_expression 	<Line: 19-19>
+                         unary_expression : factor 	<Line: 19-19>
+                          factor : variable 	<Line: 19-19>
+                           variable : ID 	<Line: 19-19>
+                            ID : m	<Line: 19>
+                       RELOP : <=	<Line: 19>
+                       simple_expression : term 	<Line: 19-19>
+                        term : unary_expression 	<Line: 19-19>
+                         unary_expression : factor 	<Line: 19-19>
+                          factor : variable 	<Line: 19-19>
+                           variable : ID 	<Line: 19-19>
+                            ID : ll	<Line: 19>
+                    SEMICOLON : ;	<Line: 19>
+                 statement : PRINTLN LPAREN ID RPAREN SEMICOLON 	<Line: 20-20>
+                  PRINTLN : println	<Line: 20>
+                  LPAREN : (	<Line: 20>
+                  ID : n	<Line: 20>
+                  RPAREN : )	<Line: 20>
+                  SEMICOLON : ;	<Line: 20>
+                statement : expression_statement 	<Line: 22-22>
+                 expression_statement : expression SEMICOLON 	<Line: 22-22>
+                  expression : variable ASSIGNOP logic_expression 	<Line: 22-22>
+                   variable : ID 	<Line: 22-22>
+                    ID : o	<Line: 22>
+                   ASSIGNOP : =	<Line: 22>
+                   logic_expression : rel_expression 	<Line: 22-22>
+                    rel_expression : simple_expression RELOP simple_expression 	<Line: 22-22>
+                     simple_expression : term 	<Line: 22-22>
+                      term : unary_expression 	<Line: 22-22>
+                       unary_expression : factor 	<Line: 22-22>
+                        factor : variable 	<Line: 22-22>
+                         variable : ID 	<Line: 22-22>
+                          ID : i	<Line: 22>
+                     RELOP : !=	<Line: 22>
+                     simple_expression : term 	<Line: 22-22>
+                      term : unary_expression 	<Line: 22-22>
+                       unary_expression : factor 	<Line: 22-22>
+                        factor : variable 	<Line: 22-22>
+                         variable : ID 	<Line: 22-22>
+                          ID : j	<Line: 22>
+                  SEMICOLON : ;	<Line: 22>
+               statement : PRINTLN LPAREN ID RPAREN SEMICOLON 	<Line: 23-23>
+                PRINTLN : println	<Line: 23>
+                LPAREN : (	<Line: 23>
+                ID : o	<Line: 23>
+                RPAREN : )	<Line: 23>
+                SEMICOLON : ;	<Line: 23>
+              statement : expression_statement 	<Line: 25-25>
+               expression_statement : expression SEMICOLON 	<Line: 25-25>
+                expression : variable ASSIGNOP logic_expression 	<Line: 25-25>
+                 variable : ID 	<Line: 25-25>
+                  ID : p	<Line: 25>
+                 ASSIGNOP : =	<Line: 25>
+                 logic_expression : rel_expression LOGICOP rel_expression 	<Line: 25-25>
+                  rel_expression : simple_expression 	<Line: 25-25>
+                   simple_expression : term 	<Line: 25-25>
+                    term : unary_expression 	<Line: 25-25>
+                     unary_expression : factor 	<Line: 25-25>
+                      factor : variable 	<Line: 25-25>
+                       variable : ID 	<Line: 25-25>
+                        ID : n	<Line: 25>
+                  LOGICOP : ||	<Line: 25>
+                  rel_expression : simple_expression 	<Line: 25-25>
+                   simple_expression : term 	<Line: 25-25>
+                    term : unary_expression 	<Line: 25-25>
+                     unary_expression : factor 	<Line: 25-25>
+                      factor : variable 	<Line: 25-25>
+                       variable : ID 	<Line: 25-25>
+                        ID : o	<Line: 25>
+                SEMICOLON : ;	<Line: 25>
+             statement : PRINTLN LPAREN ID RPAREN SEMICOLON 	<Line: 26-26>
+              PRINTLN : println	<Line: 26>
+              LPAREN : (	<Line: 26>
+              ID : p	<Line: 26>
+              RPAREN : )	<Line: 26>
+              SEMICOLON : ;	<Line: 26>
+            statement : expression_statement 	<Line: 28-28>
+             expression_statement : expression SEMICOLON 	<Line: 28-28>
+              expression : variable ASSIGNOP logic_expression 	<Line: 28-28>
+               variable : ID 	<Line: 28-28>
+                ID : p	<Line: 28>
+               ASSIGNOP : =	<Line: 28>
+               logic_expression : rel_expression LOGICOP rel_expression 	<Line: 28-28>
+                rel_expression : simple_expression 	<Line: 28-28>
+                 simple_expression : term 	<Line: 28-28>
+                  term : unary_expression 	<Line: 28-28>
+                   unary_expression : factor 	<Line: 28-28>
+                    factor : variable 	<Line: 28-28>
+                     variable : ID 	<Line: 28-28>
+                      ID : n	<Line: 28>
+                LOGICOP : &&	<Line: 28>
+                rel_expression : simple_expression 	<Line: 28-28>
+                 simple_expression : term 	<Line: 28-28>
+                  term : unary_expression 	<Line: 28-28>
+                   unary_expression : factor 	<Line: 28-28>
+                    factor : variable 	<Line: 28-28>
+                     variable : ID 	<Line: 28-28>
+                      ID : o	<Line: 28>
+              SEMICOLON : ;	<Line: 28>
+           statement : PRINTLN LPAREN ID RPAREN SEMICOLON 	<Line: 29-29>
+            PRINTLN : println	<Line: 29>
+            LPAREN : (	<Line: 29>
+            ID : p	<Line: 29>
+            RPAREN : )	<Line: 29>
+            SEMICOLON : ;	<Line: 29>
+          statement : expression_statement 	<Line: 31-31>
+           expression_statement : expression SEMICOLON 	<Line: 31-31>
+            expression : logic_expression 	<Line: 31-31>
+             logic_expression : rel_expression 	<Line: 31-31>
+              rel_expression : simple_expression 	<Line: 31-31>
+               simple_expression : term 	<Line: 31-31>
+                term : unary_expression 	<Line: 31-31>
+                 unary_expression : factor 	<Line: 31-31>
+                  factor : variable INCOP 	<Line: 31-31>
+                   variable : ID 	<Line: 31-31>
+                    ID : p	<Line: 31>
+                   INCOP : ++	<Line: 31>
+            SEMICOLON : ;	<Line: 31>
+         statement : PRINTLN LPAREN ID RPAREN SEMICOLON 	<Line: 32-32>
+          PRINTLN : println	<Line: 32>
+          LPAREN : (	<Line: 32>
+          ID : p	<Line: 32>
+          RPAREN : )	<Line: 32>
+          SEMICOLON : ;	<Line: 32>
+        statement : expression_statement 	<Line: 34-34>
+         expression_statement : expression SEMICOLON 	<Line: 34-34>
+          expression : variable ASSIGNOP logic_expression 	<Line: 34-34>
+           variable : ID 	<Line: 34-34>
+            ID : k	<Line: 34>
+           ASSIGNOP : =	<Line: 34>
+           logic_expression : rel_expression 	<Line: 34-34>
+            rel_expression : simple_expression 	<Line: 34-34>
+             simple_expression : term 	<Line: 34-34>
+              term : unary_expression 	<Line: 34-34>
+               unary_expression : ADDOP unary_expression 	<Line: 34-34>
+                ADDOP : -	<Line: 34>
+                unary_expression : factor 	<Line: 34-34>
+                 factor : variable 	<Line: 34-34>
+                  variable : ID 	<Line: 34-34>
+                   ID : p	<Line: 34>
+          SEMICOLON : ;	<Line: 34>
+       statement : PRINTLN LPAREN ID RPAREN SEMICOLON 	<Line: 35-35>
+        PRINTLN : println	<Line: 35>
+        LPAREN : (	<Line: 35>
+        ID : k	<Line: 35>
+        RPAREN : )	<Line: 35>
+        SEMICOLON : ;	<Line: 35>
+      statement : RETURN expression SEMICOLON 	<Line: 37-37>
+       RETURN : return	<Line: 37>
+       expression : logic_expression 	<Line: 37-37>
+        logic_expression : rel_expression 	<Line: 37-37>
+         rel_expression : simple_expression 	<Line: 37-37>
+          simple_expression : term 	<Line: 37-37>
+           term : unary_expression 	<Line: 37-37>
+            unary_expression : factor 	<Line: 37-37>
+             factor : CONST_INT 	<Line: 37-37>
+              CONST_INT : 0	<Line: 37>
+       SEMICOLON : ;	<Line: 37>
+     RCURL : }	<Line: 38>

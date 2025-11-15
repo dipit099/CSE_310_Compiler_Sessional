@@ -1,0 +1,86 @@
+Visiting Start_1: intf(inta){intk;k=5;while(k>0){a++;k--;}return3*a-7;a=9;}intg(inta,intb){intx,i;x=f(a)+a+b;for(i=0;i<7;i++){if(i%3==0){x=x+5;}else{x=x-1;}}returnx;}intmain(){inta,b,i;a=1;b=2;a=g(a,b);println(a);for(i=0;i<4;i++){a=3;while(a>0){b++;a--;}}println(a);println(b);println(i);return0;}
+Visiting Func_definition_1: f
+Parameter: a at offset [BP+4]
+Visiting Statement_1 (var_declaration): intk;
+Inserting variable: k
+Assigned offset for k: [BP-2]
+Visiting Expression_2: k=5
+Visiting Factor_4: 5
+Pushing variable: k to stack
+Visiting Factor_4: 0
+Visiting Rel_expression_2: k>0
+Visiting Statement_9 (return): return3*a-7;
+Visiting Factor_4: 3
+Pushing variable: a to stack
+Visiting Factor_4: 7
+Visiting Expression_2: a=9
+Visiting Factor_4: 9
+Visiting Func_definition_1: g
+Parameter: b at offset [BP+4]
+Parameter: a at offset [BP+6]
+Visiting Statement_1 (var_declaration): intx,i;
+Visiting Declaration_list: x,i
+Inserting variable: x
+Assigned offset for x: [BP-2]
+Inserting ID: i
+SymbolInfo found for ID: i
+Assigned offset for i: [BP-4]
+Visiting Expression_2: x=f(a)+a+b
+Visiting Factor_2 (function call): f
+Pushing variable: a to stack
+Pushing variable: a to stack
+Pushing variable: b to stack
+Visiting Expression_2: i=0
+Visiting Factor_4: 0
+Visiting Statement_6 (if-else): if(i%3==0){x=x+5;}else{x=x-1;}
+Pushing variable: i to stack
+Visiting Factor_4: 3
+Visiting Factor_4: 0
+Visiting Rel_expression_2: i%3==0
+Visiting Expression_2: x=x+5
+Pushing variable: x to stack
+Visiting Factor_4: 5
+Visiting Expression_2: x=x-1
+Pushing variable: x to stack
+Visiting Factor_4: 1
+Pushing variable: i to stack
+Visiting Factor_4: 7
+Visiting Rel_expression_2: i<7
+Visiting Statement_9 (return): returnx;
+Pushing variable: x to stack
+Visiting Func_definition_2: main
+Visiting Statement_1 (var_declaration): inta,b,i;
+Visiting Declaration_list: a,b,i
+Visiting Declaration_list: a,b
+Inserting variable: a
+Assigned offset for a: [BP-2]
+Inserting ID: b
+SymbolInfo found for ID: b
+Assigned offset for b: [BP-4]
+Inserting ID: i
+SymbolInfo found for ID: i
+Assigned offset for i: [BP-6]
+Visiting Expression_2: a=1
+Visiting Factor_4: 1
+Visiting Expression_2: b=2
+Visiting Factor_4: 2
+Visiting Expression_2: a=g(a,b)
+Visiting Factor_2 (function call): g
+Pushing variable: a to stack
+Pushing variable: b to stack
+### Visiting Statement_8 (println): println(a);
+Visiting Expression_2: i=0
+Visiting Factor_4: 0
+Visiting Expression_2: a=3
+Visiting Factor_4: 3
+Pushing variable: a to stack
+Visiting Factor_4: 0
+Visiting Rel_expression_2: a>0
+Pushing variable: i to stack
+Visiting Factor_4: 4
+Visiting Rel_expression_2: i<4
+### Visiting Statement_8 (println): println(a);
+### Visiting Statement_8 (println): println(b);
+### Visiting Statement_8 (println): println(i);
+Visiting Statement_9 (return): return0;
+Visiting Factor_4: 0

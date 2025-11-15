@@ -1,0 +1,14 @@
+int var(int a, int b)
+{
+	return a + b;
+}
+int main()
+{
+	float d;
+	d = var(1, 2 * 3) + 3.5 * 2;
+	int i;
+	i = 0;
+	continue;
+	break;
+	return 0;
+}

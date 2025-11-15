@@ -1,0 +1,61 @@
+Visiting Start_1: intw[10];intmain(){inti;intx[10];w[0]=-2;x[0]=w[0];i=x[0];println(i);x[1]=w[0]++;i=x[1];println(i);i=w[0];println(i);i=i+0;i=i-0;i=i*1;println(i);if((i>0&&i<10)||(i<0&&i>-10))i=100;elsei=200;println(i);return0;}
+Inserting array variable: w of size 10
+Visiting Func_definition_2: main
+Visiting Statement_1 (var_declaration): inti;
+Inserting variable: i
+Assigned offset for i: [BP-2]
+Visiting Statement_1 (var_declaration): intx[10];
+Inserting array variable: x of size 10
+Assigned base offset for array x: [BP-4]
+Visiting Expression_2: w[0]=-2
+Visiting Factor_4: 2
+Visiting Factor_4: 0
+Visiting Expression_2: x[0]=w[0]
+Visiting Factor_4: 0
+Visiting Variable_2: w[0]
+Visiting Factor_4: 0
+Visiting Expression_2: i=x[0]
+Visiting Factor_4: 0
+Visiting Variable_2: x[0]
+### Visiting Statement_8 (println): println(i);
+Visiting Expression_2: x[1]=w[0]++
+Array index: 0
+Visiting Factor_4: 1
+Visiting Expression_2: i=x[1]
+Visiting Factor_4: 1
+Visiting Variable_2: x[1]
+### Visiting Statement_8 (println): println(i);
+Visiting Expression_2: i=w[0]
+Visiting Factor_4: 0
+Visiting Variable_2: w[0]
+### Visiting Statement_8 (println): println(i);
+Visiting Expression_2: i=i+0
+Pushing variable: i to stack
+Visiting Factor_4: 0
+Visiting Expression_2: i=i-0
+Pushing variable: i to stack
+Visiting Factor_4: 0
+Visiting Expression_2: i=i*1
+Pushing variable: i to stack
+Visiting Factor_4: 1
+### Visiting Statement_8 (println): println(i);
+Visiting Statement_6 (if-else): if((i>0&&i<10)||(i<0&&i>-10))i=100;elsei=200;
+Pushing variable: i to stack
+Visiting Factor_4: 0
+Visiting Rel_expression_2: i>0
+Pushing variable: i to stack
+Visiting Factor_4: 10
+Visiting Rel_expression_2: i<10
+Pushing variable: i to stack
+Visiting Factor_4: 0
+Visiting Rel_expression_2: i<0
+Pushing variable: i to stack
+Visiting Factor_4: 10
+Visiting Rel_expression_2: i>-10
+Visiting Expression_2: i=100
+Visiting Factor_4: 100
+Visiting Expression_2: i=200
+Visiting Factor_4: 200
+### Visiting Statement_8 (println): println(i);
+Visiting Statement_9 (return): return0;
+Visiting Factor_4: 0

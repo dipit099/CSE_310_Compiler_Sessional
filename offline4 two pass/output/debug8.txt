@@ -1,0 +1,46 @@
+Visiting Start_1: intfoo(inta,intb){if(a+b<=5){return7;}returnfoo(a-2,b-1)+2*foo(a-1,b-2);}intmain(){inti,j,k;i=7;j=3;k=foo(i,j);println(k);return0;}
+Visiting Func_definition_1: foo
+Parameter: b at offset [BP+4]
+Parameter: a at offset [BP+6]
+Visiting Statement_5 (if): if(a+b<=5){return7;}
+Pushing variable: a to stack
+Pushing variable: b to stack
+Visiting Factor_4: 5
+Visiting Rel_expression_2: a+b<=5
+Visiting Statement_9 (return): return7;
+Visiting Factor_4: 7
+Visiting Statement_9 (return): returnfoo(a-2,b-1)+2*foo(a-1,b-2);
+Visiting Factor_2 (function call): foo
+Pushing variable: a to stack
+Visiting Factor_4: 2
+Pushing variable: b to stack
+Visiting Factor_4: 1
+Visiting Factor_4: 2
+Visiting Factor_2 (function call): foo
+Pushing variable: a to stack
+Visiting Factor_4: 1
+Pushing variable: b to stack
+Visiting Factor_4: 2
+Visiting Func_definition_2: main
+Visiting Statement_1 (var_declaration): inti,j,k;
+Visiting Declaration_list: i,j,k
+Visiting Declaration_list: i,j
+Inserting variable: i
+Assigned offset for i: [BP-2]
+Inserting ID: j
+SymbolInfo found for ID: j
+Assigned offset for j: [BP-4]
+Inserting ID: k
+SymbolInfo found for ID: k
+Assigned offset for k: [BP-6]
+Visiting Expression_2: i=7
+Visiting Factor_4: 7
+Visiting Expression_2: j=3
+Visiting Factor_4: 3
+Visiting Expression_2: k=foo(i,j)
+Visiting Factor_2 (function call): foo
+Pushing variable: i to stack
+Pushing variable: j to stack
+### Visiting Statement_8 (println): println(k);
+Visiting Statement_9 (return): return0;
+Visiting Factor_4: 0

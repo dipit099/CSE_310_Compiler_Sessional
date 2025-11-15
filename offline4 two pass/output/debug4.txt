@@ -1,0 +1,71 @@
+Visiting Start_1: inta,b,c;voidfunc_a(){a=7;}intfoo(inta){a=a+3;returna;}intbar(inta,intb){c=4*a+2*b;returnc;}intmain(){inti,j,k,l;i=5;j=6;func_a();println(a);k=foo(i);println(k);l=bar(i,j);println(l);j=6*bar(i,j)+2-3*foo(i);println(j);return0;}
+Visiting Declaration_list: a,b,c
+Visiting Declaration_list: a,b
+Inserting variable: a
+Inserting ID: b
+SymbolInfo found for ID: b
+Inserting ID: c
+SymbolInfo found for ID: c
+Visiting Func_definition_2: func_a
+Visiting Expression_2: a=7
+Visiting Factor_4: 7
+Visiting Func_definition_1: foo
+Parameter: a at offset [BP+4]
+Visiting Expression_2: a=a+3
+Pushing variable: a to stack
+Visiting Factor_4: 3
+Visiting Statement_9 (return): returna;
+Pushing variable: a to stack
+Visiting Func_definition_1: bar
+Parameter: b at offset [BP+4]
+Parameter: a at offset [BP+6]
+Visiting Expression_2: c=4*a+2*b
+Visiting Factor_4: 4
+Pushing variable: a to stack
+Visiting Factor_4: 2
+Pushing variable: b to stack
+Visiting Statement_9 (return): returnc;
+Pushing variable: c to stack
+Visiting Func_definition_2: main
+Visiting Statement_1 (var_declaration): inti,j,k,l;
+Visiting Declaration_list: i,j,k,l
+Visiting Declaration_list: i,j,k
+Visiting Declaration_list: i,j
+Inserting variable: i
+Assigned offset for i: [BP-2]
+Inserting ID: j
+SymbolInfo found for ID: j
+Assigned offset for j: [BP-4]
+Inserting ID: k
+SymbolInfo found for ID: k
+Assigned offset for k: [BP-6]
+Inserting ID: l
+SymbolInfo found for ID: l
+Assigned offset for l: [BP-8]
+Visiting Expression_2: i=5
+Visiting Factor_4: 5
+Visiting Expression_2: j=6
+Visiting Factor_4: 6
+Visiting Factor_2 (function call): func_a
+### Visiting Statement_8 (println): println(a);
+Visiting Expression_2: k=foo(i)
+Visiting Factor_2 (function call): foo
+Pushing variable: i to stack
+### Visiting Statement_8 (println): println(k);
+Visiting Expression_2: l=bar(i,j)
+Visiting Factor_2 (function call): bar
+Pushing variable: i to stack
+Pushing variable: j to stack
+### Visiting Statement_8 (println): println(l);
+Visiting Expression_2: j=6*bar(i,j)+2-3*foo(i)
+Visiting Factor_4: 6
+Visiting Factor_2 (function call): bar
+Pushing variable: i to stack
+Pushing variable: j to stack
+Visiting Factor_4: 2
+Visiting Factor_4: 3
+Visiting Factor_2 (function call): foo
+Pushing variable: i to stack
+### Visiting Statement_8 (println): println(j);
+Visiting Statement_9 (return): return0;
+Visiting Factor_4: 0

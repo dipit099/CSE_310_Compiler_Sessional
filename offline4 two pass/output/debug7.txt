@@ -1,0 +1,60 @@
+Visiting Start_1: intmain(){inti;if(i>0||i<10)i=100;elsei=200;if(i>20&&i<30)i=300;elsei=400;if((i>40&&i<50)||(i<60&&i>70))i=500;elsei=600;if(i-->600&&i++<700)println(i);if(i>500||i++<700)println(i);println(i);return0;}
+Visiting Func_definition_2: main
+Visiting Statement_1 (var_declaration): inti;
+Inserting variable: i
+Assigned offset for i: [BP-2]
+Visiting Statement_6 (if-else): if(i>0||i<10)i=100;elsei=200;
+Pushing variable: i to stack
+Visiting Factor_4: 0
+Visiting Rel_expression_2: i>0
+Pushing variable: i to stack
+Visiting Factor_4: 10
+Visiting Rel_expression_2: i<10
+Visiting Expression_2: i=100
+Visiting Factor_4: 100
+Visiting Expression_2: i=200
+Visiting Factor_4: 200
+Visiting Statement_6 (if-else): if(i>20&&i<30)i=300;elsei=400;
+Pushing variable: i to stack
+Visiting Factor_4: 20
+Visiting Rel_expression_2: i>20
+Pushing variable: i to stack
+Visiting Factor_4: 30
+Visiting Rel_expression_2: i<30
+Visiting Expression_2: i=300
+Visiting Factor_4: 300
+Visiting Expression_2: i=400
+Visiting Factor_4: 400
+Visiting Statement_6 (if-else): if((i>40&&i<50)||(i<60&&i>70))i=500;elsei=600;
+Pushing variable: i to stack
+Visiting Factor_4: 40
+Visiting Rel_expression_2: i>40
+Pushing variable: i to stack
+Visiting Factor_4: 50
+Visiting Rel_expression_2: i<50
+Pushing variable: i to stack
+Visiting Factor_4: 60
+Visiting Rel_expression_2: i<60
+Pushing variable: i to stack
+Visiting Factor_4: 70
+Visiting Rel_expression_2: i>70
+Visiting Expression_2: i=500
+Visiting Factor_4: 500
+Visiting Expression_2: i=600
+Visiting Factor_4: 600
+Visiting Statement_5 (if): if(i-->600&&i++<700)println(i);
+Visiting Factor_4: 600
+Visiting Rel_expression_2: i-->600
+Visiting Factor_4: 700
+Visiting Rel_expression_2: i++<700
+### Visiting Statement_8 (println): println(i);
+Visiting Statement_5 (if): if(i>500||i++<700)println(i);
+Pushing variable: i to stack
+Visiting Factor_4: 500
+Visiting Rel_expression_2: i>500
+Visiting Factor_4: 700
+Visiting Rel_expression_2: i++<700
+### Visiting Statement_8 (println): println(i);
+### Visiting Statement_8 (println): println(i);
+Visiting Statement_9 (return): return0;
+Visiting Factor_4: 0

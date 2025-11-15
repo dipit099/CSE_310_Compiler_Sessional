@@ -1,0 +1,32 @@
+Visiting Start_1: intmain(){inta,b,c[3];a=1*(2+3)%3;b=1<5;c[0]=2;if(a&&b)c[0]++;elsec[1]=c[0];println(a);println(b);}
+Visiting Func_definition_2: main
+Visiting Statement_1 (var_declaration): inta,b,c[3];
+Visiting Declaration_list: a,b
+Inserting variable: a
+Assigned offset for a: [BP-2]
+Inserting ID: b
+SymbolInfo found for ID: b
+Assigned offset for b: [BP-4]
+Assigned base offset for array c: [BP-6]
+Visiting Expression_2: a=1*(2+3)%3
+Visiting Factor_4: 1
+Visiting Factor_4: 2
+Visiting Factor_4: 3
+Visiting Factor_4: 3
+Visiting Expression_2: b=1<5
+Visiting Factor_4: 1
+Visiting Factor_4: 5
+Visiting Rel_expression_2: 1<5
+Visiting Expression_2: c[0]=2
+Visiting Factor_4: 2
+Visiting Factor_4: 0
+Visiting Statement_6 (if-else): if(a&&b)c[0]++;elsec[1]=c[0];
+Pushing variable: a to stack
+Pushing variable: b to stack
+Array index: 0
+Visiting Expression_2: c[1]=c[0]
+Visiting Factor_4: 0
+Visiting Variable_2: c[0]
+Visiting Factor_4: 1
+### Visiting Statement_8 (println): println(a);
+### Visiting Statement_8 (println): println(b);

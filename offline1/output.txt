@@ -1,0 +1,13 @@
+Hash Function Collision Report
+Number of buckets : 25
+
+=========================================
+Hash Function       Average Collision Ratio
+
+SDBM                4.95333             
+
+DJB                 4.98667             
+
+JENKINS             5.89333             
+
+=========================================

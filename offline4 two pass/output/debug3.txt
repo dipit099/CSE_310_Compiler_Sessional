@@ -1,0 +1,46 @@
+Visiting Start_1: intmain(){inti,j,k,ll;for(i=0;i<6;i++){println(i);}k=4;ll=6;while(k>0){ll=ll+3;k--;}println(ll);println(k);k=4;ll=6;while(k--){ll=ll+3;}println(ll);println(k);return0;}
+Visiting Func_definition_2: main
+Visiting Statement_1 (var_declaration): inti,j,k,ll;
+Visiting Declaration_list: i,j,k,ll
+Visiting Declaration_list: i,j,k
+Visiting Declaration_list: i,j
+Inserting variable: i
+Assigned offset for i: [BP-2]
+Inserting ID: j
+SymbolInfo found for ID: j
+Assigned offset for j: [BP-4]
+Inserting ID: k
+SymbolInfo found for ID: k
+Assigned offset for k: [BP-6]
+Inserting ID: ll
+SymbolInfo found for ID: ll
+Assigned offset for ll: [BP-8]
+Visiting Expression_2: i=0
+Visiting Factor_4: 0
+### Visiting Statement_8 (println): println(i);
+Pushing variable: i to stack
+Visiting Factor_4: 6
+Visiting Rel_expression_2: i<6
+Visiting Expression_2: k=4
+Visiting Factor_4: 4
+Visiting Expression_2: ll=6
+Visiting Factor_4: 6
+Visiting Expression_2: ll=ll+3
+Pushing variable: ll to stack
+Visiting Factor_4: 3
+Pushing variable: k to stack
+Visiting Factor_4: 0
+Visiting Rel_expression_2: k>0
+### Visiting Statement_8 (println): println(ll);
+### Visiting Statement_8 (println): println(k);
+Visiting Expression_2: k=4
+Visiting Factor_4: 4
+Visiting Expression_2: ll=6
+Visiting Factor_4: 6
+Visiting Expression_2: ll=ll+3
+Pushing variable: ll to stack
+Visiting Factor_4: 3
+### Visiting Statement_8 (println): println(ll);
+### Visiting Statement_8 (println): println(k);
+Visiting Statement_9 (return): return0;
+Visiting Factor_4: 0

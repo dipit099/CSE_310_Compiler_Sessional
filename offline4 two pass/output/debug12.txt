@@ -1,0 +1,31 @@
+Visiting Start_1: intmain(){inta,b,c,i;b=0;c=1;for(i=0;i<4;i++){a=3;while(a--){b++;}}println(a);println(b);println(c);}
+Visiting Func_definition_2: main
+Visiting Statement_1 (var_declaration): inta,b,c,i;
+Visiting Declaration_list: a,b,c,i
+Visiting Declaration_list: a,b,c
+Visiting Declaration_list: a,b
+Inserting variable: a
+Assigned offset for a: [BP-2]
+Inserting ID: b
+SymbolInfo found for ID: b
+Assigned offset for b: [BP-4]
+Inserting ID: c
+SymbolInfo found for ID: c
+Assigned offset for c: [BP-6]
+Inserting ID: i
+SymbolInfo found for ID: i
+Assigned offset for i: [BP-8]
+Visiting Expression_2: b=0
+Visiting Factor_4: 0
+Visiting Expression_2: c=1
+Visiting Factor_4: 1
+Visiting Expression_2: i=0
+Visiting Factor_4: 0
+Visiting Expression_2: a=3
+Visiting Factor_4: 3
+Pushing variable: i to stack
+Visiting Factor_4: 4
+Visiting Rel_expression_2: i<4
+### Visiting Statement_8 (println): println(a);
+### Visiting Statement_8 (println): println(b);
+### Visiting Statement_8 (println): println(c);

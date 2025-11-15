@@ -1,0 +1,47 @@
+Visiting Start_1: intfunc(intn){inti;if(n==0)return0;i=n;returnfunc(n-1)+i;}intfunc2(intn){inti;if(n==0)return0;i=n;returnfunc(n-1)+i;}intmain(){inta;a=func(7);println(a);return0;}
+Visiting Func_definition_1: func
+Parameter: n at offset [BP+4]
+Visiting Statement_1 (var_declaration): inti;
+Inserting variable: i
+Assigned offset for i: [BP-2]
+Visiting Statement_5 (if): if(n==0)return0;
+Pushing variable: n to stack
+Visiting Factor_4: 0
+Visiting Rel_expression_2: n==0
+Visiting Statement_9 (return): return0;
+Visiting Factor_4: 0
+Visiting Expression_2: i=n
+Pushing variable: n to stack
+Visiting Statement_9 (return): returnfunc(n-1)+i;
+Visiting Factor_2 (function call): func
+Pushing variable: n to stack
+Visiting Factor_4: 1
+Pushing variable: i to stack
+Visiting Func_definition_1: func2
+Parameter: n at offset [BP+4]
+Visiting Statement_1 (var_declaration): inti;
+Inserting variable: i
+Assigned offset for i: [BP-2]
+Visiting Statement_5 (if): if(n==0)return0;
+Pushing variable: n to stack
+Visiting Factor_4: 0
+Visiting Rel_expression_2: n==0
+Visiting Statement_9 (return): return0;
+Visiting Factor_4: 0
+Visiting Expression_2: i=n
+Pushing variable: n to stack
+Visiting Statement_9 (return): returnfunc(n-1)+i;
+Visiting Factor_2 (function call): func
+Pushing variable: n to stack
+Visiting Factor_4: 1
+Pushing variable: i to stack
+Visiting Func_definition_2: main
+Visiting Statement_1 (var_declaration): inta;
+Inserting variable: a
+Assigned offset for a: [BP-2]
+Visiting Expression_2: a=func(7)
+Visiting Factor_2 (function call): func
+Visiting Factor_4: 7
+### Visiting Statement_8 (println): println(a);
+Visiting Statement_9 (return): return0;
+Visiting Factor_4: 0
